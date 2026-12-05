@@ -371,6 +371,7 @@ Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=
 | 323   |  🛡️ PhishGuard – AI-Based Phishing Website Detection | [👆](https://github.com/Unnatti687/PhishGaurd-AI-Based-Phishing-Detection) |
 | 324   |  🛡️ UPI Real-Time Intrusion Detection System | [👆](https://github.com/yasharyan90/upi-fraud-ids) |
 | 325   |  EIREE — Intelligent AI Voice Assistant | [👆](https://github.com/Tanu3010/EIREE_AI-Assistant) |
+| 326   |  nanochat — A compact, end-to-end ChatGPT-style project | [👆](https://github.com/karpathy/nanochat) |
 
 
 ***More Projects list is coming...!!!***
