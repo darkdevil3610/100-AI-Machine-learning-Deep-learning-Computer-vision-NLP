@@ -374,7 +374,7 @@ Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=
 | 326   |  nanochat — A compact, end-to-end ChatGPT-style project | [👆](https://github.com/karpathy/nanochat) |
 | 327   |  OpenUI — The open standard for generative UI | [👆](https://github.com/thesysdev/openui) |
 | 328   |  AI-assisted hiring: explained resume scores,short voice interview | [👆](https://github.com/mohitcdry/RecuritAI) |
-
+| 329   |  SmartGrid AI - Real-time AI energy analytics platform | [👆](https://github.com/ishani1813/smartgrid-ai) |
 
 ***More Projects list is coming...!!!***
 
